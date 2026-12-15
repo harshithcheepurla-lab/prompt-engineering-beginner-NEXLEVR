@@ -14,4 +14,4 @@ A collection of structured prompt engineering documentation, brand voice analysi
 1. Download any `.docx` file directly from the repository file list above.
 2. Open the document in Microsoft Word or Google Docs.
 3. Copy the prompt templates and replace the bracketed placeholders with your specific business, product, or audience details before running them in your preferred AI tool[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
-4.
+
